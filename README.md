@@ -3,7 +3,7 @@ DBFDNet
 
 PyTorch implementation of **Dual-Branch Learning with Vessel-Scale-Aware Feature Decoupling for Retinal Vessel Segmentation**.
 
-Wide variations in vessel width and contrast make accurate retinal vessel segmentation challenging. To address this challenge, this paper presents a Dual-Branch Learning with Vessel-Scale-Aware Feature Decoupling Network (DBFDNet). The method derives thick and thin vessel labels from the full vessel annotation and uses each label to supervise a dedicated branch. To preserve connections between thin vessel segments, the thin vessel label includes both the segments themselves and the paths that connect them in the original annotation. The network fuses features from the two branches to produce the final vessel label. DBFDNet achieves the highest Dice score among the methods compared on each of four public datasets, with gains of 0.04\% to 1.64\% over the best competing result on each dataset. Source code will be available.
+DBFDNet is a dual-branch network for retinal vessel segmentation. The full vessel annotations are decoupled into thick and thin vessel labels based on vessel width while preserving thin vessel connectivity. The thick vessel branch incorporates a vessel-weighted regional context module to capture the overall vessel structure, while the thin vessel branch employs a dilated-snake feature extraction module to capture curved thin vessels. Finally, a topology-uncertainty guided fusion module integrates the features from both branches to generate the final vessel segmentation.
 
 Experiment
 ----------
